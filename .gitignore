@@ -1,0 +1,6 @@
+node_modules/
+.env
+npm-debug.log*
+
+# Unrelated leftover scaffold, not part of this project
+dc-technology-tmp/

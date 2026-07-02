@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/navbar') %>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Your Trusted Partner in <span>Computer Sales &amp; Service</span></h1>
+          <p class="hero__subtitle">
+            From reliable hardware to expert repairs and IT support, DC Technology Company Limited
+            keeps your business and home computing running smoothly.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--accent">Get a Quote</a>
+            <a href="#services" class="btn btn--outline">Our Services</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__glow"></div>
+          <img src="/images/logo.jpg" alt="DC Technology Company Limited logo" class="hero__logo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow">About Us</p>
+          <h2 class="section__title">Powering Your Technology Needs</h2>
+          <p class="section__lead">
+            DC Technology Company Limited is a computer sales &amp; service company dedicated to
+            delivering quality hardware, dependable repairs, and expert IT support. We combine
+            technical expertise with a customer-first approach to keep you connected and productive.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card card--value">
+            <div class="card__icon"><i class="fa-solid fa-handshake"></i></div>
+            <h3 class="card__title">Reliable Service</h3>
+            <p class="card__text">Consistent, on-time support you can count on, every single time.</p>
+          </div>
+          <div class="card card--value">
+            <div class="card__icon"><i class="fa-solid fa-user-gear"></i></div>
+            <h3 class="card__title">Expert Technicians</h3>
+            <p class="card__text">Certified professionals with years of hands-on hardware and IT experience.</p>
+          </div>
+          <div class="card card--value">
+            <div class="card__icon"><i class="fa-solid fa-award"></i></div>
+            <h3 class="card__title">Quality Products</h3>
+            <p class="card__text">Only trusted brands and genuine components make it into our inventory.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="services section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow">What We Offer</p>
+          <h2 class="section__title">Our Services</h2>
+          <p class="section__lead">Comprehensive computer solutions for individuals and businesses.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <div class="card__icon"><i class="fa-solid fa-desktop"></i></div>
+            <h3 class="card__title">Computer Sales</h3>
+            <p class="card__text">Laptops, desktops, and accessories from trusted brands at competitive prices.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3 class="card__title">Repairs &amp; Maintenance</h3>
+            <p class="card__text">Fast, reliable diagnostics and repairs to get your devices back in action.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h3 class="card__title">Networking Setup</h3>
+            <p class="card__text">Secure, high-performance network installation for homes and offices.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon"><i class="fa-solid fa-headset"></i></div>
+            <h3 class="card__title">IT Support &amp; Consulting</h3>
+            <p class="card__text">Ongoing technical support and strategic guidance for your technology needs.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon"><i class="fa-solid fa-download"></i></div>
+            <h3 class="card__title">Software Installation</h3>
+            <p class="card__text">Operating systems, productivity suites, and security software, set up right.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3 class="card__title">Hardware Upgrades</h3>
+            <p class="card__text">RAM, storage, and component upgrades to boost performance and extend lifespan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section id="products" class="products section">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow">Browse</p>
+          <h2 class="section__title">Featured Products</h2>
+          <p class="section__lead">Explore our range of computers and accessories.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <div class="product-card">
+            <div class="product-card__image product-card__image--laptops" role="img" aria-label="Laptops category">
+              <i class="fa-solid fa-laptop"></i>
+            </div>
+            <h3 class="product-card__title">Laptops</h3>
+            <p class="product-card__text">Business, gaming, and everyday laptops for every budget.</p>
+            <a href="#contact" class="btn btn--outline btn--sm">View More</a>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image product-card__image--desktops" role="img" aria-label="Desktops category">
+              <i class="fa-solid fa-computer"></i>
+            </div>
+            <h3 class="product-card__title">Desktops</h3>
+            <p class="product-card__text">Powerful desktop towers and all-in-ones for work or play.</p>
+            <a href="#contact" class="btn btn--outline btn--sm">View More</a>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image product-card__image--accessories" role="img" aria-label="Accessories category">
+              <i class="fa-solid fa-keyboard"></i>
+            </div>
+            <h3 class="product-card__title">Accessories</h3>
+            <p class="product-card__text">Keyboards, mice, monitors, storage, and more.</p>
+            <a href="#contact" class="btn btn--outline btn--sm">View More</a>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image product-card__image--printers" role="img" aria-label="Printers category">
+              <i class="fa-solid fa-print"></i>
+            </div>
+            <h3 class="product-card__title">Printers</h3>
+            <p class="product-card__text">Reliable home and office printing solutions.</p>
+            <a href="#contact" class="btn btn--outline btn--sm">View More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US / STATS ============ -->
+    <section class="stats">
+      <div class="container">
+        <div class="section__header section__header--light">
+          <p class="section__eyebrow">Why Choose Us</p>
+          <h2 class="section__title">Trusted By Our Community</h2>
+        </div>
+        <div class="grid grid--4 stats__grid">
+          <div class="stat">
+            <span class="stat__number" data-target="12">0</span><span class="stat__suffix">+</span>
+            <p class="stat__label">Years of Experience</p>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="3500">0</span><span class="stat__suffix">+</span>
+            <p class="stat__label">Customers Served</p>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="8000">0</span><span class="stat__suffix">+</span>
+            <p class="stat__label">Devices Repaired</p>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="99">0</span><span class="stat__suffix">%</span>
+            <p class="stat__label">Customer Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow">Testimonials</p>
+          <h2 class="section__title">What Our Customers Say</h2>
+        </div>
+
+        <div class="grid grid--3">
+          <blockquote class="testimonial">
+            <i class="fa-solid fa-quote-left testimonial__icon"></i>
+            <p class="testimonial__text">
+              "DC Technology fixed my laptop in record time and the pricing was very fair. Highly recommend!"
+            </p>
+            <footer class="testimonial__author">— Ama Owusu</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <i class="fa-solid fa-quote-left testimonial__icon"></i>
+            <p class="testimonial__text">
+              "Professional, knowledgeable, and friendly. They set up our entire office network without a hitch."
+            </p>
+            <footer class="testimonial__author">— Kwame Boateng</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <i class="fa-solid fa-quote-left testimonial__icon"></i>
+            <p class="testimonial__text">
+              "Great selection of laptops and honest advice on what would best fit my needs and budget."
+            </p>
+            <footer class="testimonial__author">— Linda Mensah</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact section section--alt">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <p class="section__eyebrow">Get In Touch</p>
+          <h2 class="section__title">Contact Us</h2>
+          <p class="section__lead">Have a question or need a quote? Reach out and our team will respond promptly.</p>
+
+          <ul class="contact__details">
+            <li><i class="fa-solid fa-location-dot"></i> 123 Tech Avenue, Accra, Ghana</li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+233000000000">+233 00 000 0000</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@dctechnology.com">info@dctechnology.com</a></li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Sat: 8:00am - 6:00pm</li>
+          </ul>
+
+          <div class="contact__map" role="img" aria-label="Map placeholder showing company location">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Map Placeholder</span>
+          </div>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="form__group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required aria-required="true" />
+          </div>
+          <div class="form__group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required aria-required="true" />
+          </div>
+          <div class="form__group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+          </div>
+          <button type="submit" class="btn btn--accent form__submit">
+            <span class="form__submit-text">Send Message</span>
+          </button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
